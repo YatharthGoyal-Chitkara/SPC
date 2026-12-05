@@ -1,0 +1,3 @@
+Experiment No. 24
+Aim: Create a program to Multiply Two Matrices Using Multi-Dimensional Arrays.
+Concept Used: Matrix multiplication and nested loops.

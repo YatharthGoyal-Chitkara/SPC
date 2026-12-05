@@ -1,0 +1,3 @@
+Experiment No. 20
+Aim: Write user-defined functions for (a) calculating factorial, (b) checking prime number, and (c) swapping two numbers.
+Concept Used: Functions, return values and pointers.

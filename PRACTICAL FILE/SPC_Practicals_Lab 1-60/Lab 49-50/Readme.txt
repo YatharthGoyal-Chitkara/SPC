@@ -1,0 +1,3 @@
+Experiment No. 25
+Aim: Use array concept to find transpose of a Matrix.
+Concept Used: Two-dimensional arrays and interchange of indices.

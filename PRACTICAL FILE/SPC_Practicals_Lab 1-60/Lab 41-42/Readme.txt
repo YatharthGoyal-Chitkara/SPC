@@ -1,0 +1,3 @@
+Experiment No. 21
+Aim: Experiment with auto, static, register, and extern variables.
+Concept Used: Storage classes and lifetime.
